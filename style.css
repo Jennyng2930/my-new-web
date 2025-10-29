@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;   /* center text and images */
+  background-color: #cbeab2;  /* light blue background */
+  margin: 0;
+  padding: 20px;
+}
+
+img {
+  border-radius: 50%;  /* make photo round */
+  margin-top: 20px;
+}
+
+h1 {
+  color: #333;
+}
+
+p {
+  font-size: 18px;
+  color: #555;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  font-size: 16px;
+  margin: 5px 0;
+}
